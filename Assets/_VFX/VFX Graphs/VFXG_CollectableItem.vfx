@@ -388,8 +388,8 @@ MonoBehaviour:
   - title: Color Engine (0 to 1)
     position:
       serializedVersion: 2
-      x: -840
-      y: 530
+      x: -870
+      y: 616
       width: 959
       height: 412
     contents:
@@ -637,8 +637,8 @@ MonoBehaviour:
   - title: -1 to 1
     position:
       serializedVersion: 2
-      x: -420
-      y: 720
+      x: -450
+      y: 806
       width: 115
       height: 100
     contents: 
@@ -648,8 +648,8 @@ MonoBehaviour:
   - title: 0 to 2
     position:
       serializedVersion: 2
-      x: -232
-      y: 691
+      x: -262
+      y: 777
       width: 115
       height: 100
     contents: 
@@ -659,8 +659,8 @@ MonoBehaviour:
   - title: 0 to 1
     position:
       serializedVersion: 2
-      x: -35
-      y: 695
+      x: -65
+      y: 781
       width: 115
       height: 100
     contents: 
@@ -890,8 +890,136 @@ MonoBehaviour:
     max: Infinity
     enumValues: []
     descendantCount: 0
+  - name: Item Height
+    path: Item Height
+    tooltip: '"From Ground"'
+    space: -1
+    spaceable: 0
+    sheetType: m_Float
+    realType: Single
+    defaultValue:
+      m_Type:
+        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
+          PublicKeyToken=b77a5c561934e089
+      m_SerializableObject: 0.25
+    min: -Infinity
+    max: Infinity
+    enumValues: []
+    descendantCount: 0
+  - name: Item Size
+    path: Item Size
+    tooltip: 
+    space: -1
+    spaceable: 0
+    sheetType: m_Float
+    realType: Single
+    defaultValue:
+      m_Type:
+        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
+          PublicKeyToken=b77a5c561934e089
+      m_SerializableObject: 0.15
+    min: -Infinity
+    max: Infinity
+    enumValues: []
+    descendantCount: 0
+  - name: Item Mesh
+    path: Item Mesh
+    tooltip: 
+    space: -1
+    spaceable: 0
+    sheetType: m_NamedObject
+    realType: Mesh
+    defaultValue:
+      m_Type:
+        m_SerializableType: UnityEngine.Mesh, UnityEngine.CoreModule, Version=0.0.0.0,
+          Culture=neutral, PublicKeyToken=null
+      m_SerializableObject: '{"obj":{"fileID":-4974468687409285168,"guid":"77f765e3094d41c499b11d81bc20b834","type":3}}'
+    min: -Infinity
+    max: Infinity
+    enumValues: []
+    descendantCount: 0
   - name: Item On
     path: Item On
+    tooltip: 
+    space: -1
+    spaceable: 0
+    sheetType: m_Bool
+    realType: Boolean
+    defaultValue:
+      m_Type:
+        m_SerializableType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral,
+          PublicKeyToken=b77a5c561934e089
+      m_SerializableObject: True
+    min: -Infinity
+    max: Infinity
+    enumValues: []
+    descendantCount: 0
+  - name: Item X Rotation Factor
+    path: Item X Rotation Factor
+    tooltip: 
+    space: -1
+    spaceable: 0
+    sheetType: m_Float
+    realType: Single
+    defaultValue:
+      m_Type:
+        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
+          PublicKeyToken=b77a5c561934e089
+      m_SerializableObject: 30
+    min: -Infinity
+    max: Infinity
+    enumValues: []
+    descendantCount: 0
+  - name: Item Rotation Multiplier
+    path: Item Rotation Multiplier
+    tooltip: 
+    space: -1
+    spaceable: 0
+    sheetType: m_Float
+    realType: Single
+    defaultValue:
+      m_Type:
+        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
+          PublicKeyToken=b77a5c561934e089
+      m_SerializableObject: 1
+    min: -Infinity
+    max: Infinity
+    enumValues: []
+    descendantCount: 0
+  - name: Item Z Rotation Factor
+    path: Item Z Rotation Factor
+    tooltip: 
+    space: -1
+    spaceable: 0
+    sheetType: m_Float
+    realType: Single
+    defaultValue:
+      m_Type:
+        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
+          PublicKeyToken=b77a5c561934e089
+      m_SerializableObject: 30
+    min: -Infinity
+    max: Infinity
+    enumValues: []
+    descendantCount: 0
+  - name: Item Y Rotation Factor
+    path: Item Y Rotation Factor
+    tooltip: 
+    space: -1
+    spaceable: 0
+    sheetType: m_Float
+    realType: Single
+    defaultValue:
+      m_Type:
+        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
+          PublicKeyToken=b77a5c561934e089
+      m_SerializableObject: 30
+    min: -Infinity
+    max: Infinity
+    enumValues: []
+    descendantCount: 0
+  - name: Item Rotation On
+    path: Item Rotation On
     tooltip: 
     space: -1
     spaceable: 0
@@ -986,134 +1114,6 @@ MonoBehaviour:
     max: Infinity
     enumValues: []
     descendantCount: 0
-  - name: Item Height
-    path: Item Height
-    tooltip: '"From Ground"'
-    space: -1
-    spaceable: 0
-    sheetType: m_Float
-    realType: Single
-    defaultValue:
-      m_Type:
-        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
-          PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: 0.25
-    min: -Infinity
-    max: Infinity
-    enumValues: []
-    descendantCount: 0
-  - name: Item Size
-    path: Item Size
-    tooltip: 
-    space: -1
-    spaceable: 0
-    sheetType: m_Float
-    realType: Single
-    defaultValue:
-      m_Type:
-        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
-          PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: 0.15
-    min: -Infinity
-    max: Infinity
-    enumValues: []
-    descendantCount: 0
-  - name: Item Mesh
-    path: Item Mesh
-    tooltip: 
-    space: -1
-    spaceable: 0
-    sheetType: m_NamedObject
-    realType: Mesh
-    defaultValue:
-      m_Type:
-        m_SerializableType: UnityEngine.Mesh, UnityEngine.CoreModule, Version=0.0.0.0,
-          Culture=neutral, PublicKeyToken=null
-      m_SerializableObject: '{"obj":{"fileID":-4974468687409285168,"guid":"77f765e3094d41c499b11d81bc20b834","type":3}}'
-    min: -Infinity
-    max: Infinity
-    enumValues: []
-    descendantCount: 0
-  - name: Item X Rotation Factor
-    path: Item X Rotation Factor
-    tooltip: 
-    space: -1
-    spaceable: 0
-    sheetType: m_Float
-    realType: Single
-    defaultValue:
-      m_Type:
-        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
-          PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: 30
-    min: -Infinity
-    max: Infinity
-    enumValues: []
-    descendantCount: 0
-  - name: Item Y Rotation Factor
-    path: Item Y Rotation Factor
-    tooltip: 
-    space: -1
-    spaceable: 0
-    sheetType: m_Float
-    realType: Single
-    defaultValue:
-      m_Type:
-        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
-          PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: 30
-    min: -Infinity
-    max: Infinity
-    enumValues: []
-    descendantCount: 0
-  - name: Item Z Rotation Factor
-    path: Item Z Rotation Factor
-    tooltip: 
-    space: -1
-    spaceable: 0
-    sheetType: m_Float
-    realType: Single
-    defaultValue:
-      m_Type:
-        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
-          PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: 30
-    min: -Infinity
-    max: Infinity
-    enumValues: []
-    descendantCount: 0
-  - name: Item Rotation Multiplier
-    path: Item Rotation Multiplier
-    tooltip: 
-    space: -1
-    spaceable: 0
-    sheetType: m_Float
-    realType: Single
-    defaultValue:
-      m_Type:
-        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
-          PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: 1
-    min: -Infinity
-    max: Infinity
-    enumValues: []
-    descendantCount: 0
-  - name: Item Rotation On
-    path: Item Rotation On
-    tooltip: 
-    space: -1
-    spaceable: 0
-    sheetType: m_Bool
-    realType: Boolean
-    defaultValue:
-      m_Type:
-        m_SerializableType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral,
-          PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: True
-    min: -Infinity
-    max: Infinity
-    enumValues: []
-    descendantCount: 0
   - name: Vertical Flare
     path: 
     tooltip: 
@@ -1125,22 +1125,6 @@ MonoBehaviour:
       m_Type:
         m_SerializableType: 
       m_SerializableObject: 
-    min: -Infinity
-    max: Infinity
-    enumValues: []
-    descendantCount: 0
-  - name: Vertical Flare
-    path: Vertical Flare
-    tooltip: 
-    space: -1
-    spaceable: 0
-    sheetType: m_Bool
-    realType: Boolean
-    defaultValue:
-      m_Type:
-        m_SerializableType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral,
-          PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: True
     min: -Infinity
     max: Infinity
     enumValues: []
@@ -1193,6 +1177,22 @@ MonoBehaviour:
     max: Infinity
     enumValues: []
     descendantCount: 0
+  - name: Vertical Flare
+    path: Vertical Flare
+    tooltip: 
+    space: -1
+    spaceable: 0
+    sheetType: m_Bool
+    realType: Boolean
+    defaultValue:
+      m_Type:
+        m_SerializableType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral,
+          PublicKeyToken=b77a5c561934e089
+      m_SerializableObject: True
+    min: -Infinity
+    max: Infinity
+    enumValues: []
+    descendantCount: 0
   - name: Ground Flare
     path: 
     tooltip: 
@@ -1204,22 +1204,6 @@ MonoBehaviour:
       m_Type:
         m_SerializableType: 
       m_SerializableObject: 
-    min: -Infinity
-    max: Infinity
-    enumValues: []
-    descendantCount: 0
-  - name: Ground Flare On
-    path: Ground Flare On
-    tooltip: 
-    space: -1
-    spaceable: 0
-    sheetType: m_Bool
-    realType: Boolean
-    defaultValue:
-      m_Type:
-        m_SerializableType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral,
-          PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: True
     min: -Infinity
     max: Infinity
     enumValues: []
@@ -1240,6 +1224,22 @@ MonoBehaviour:
     max: Infinity
     enumValues: []
     descendantCount: 0
+  - name: Ground Flare On
+    path: Ground Flare On
+    tooltip: 
+    space: -1
+    spaceable: 0
+    sheetType: m_Bool
+    realType: Boolean
+    defaultValue:
+      m_Type:
+        m_SerializableType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral,
+          PublicKeyToken=b77a5c561934e089
+      m_SerializableObject: True
+    min: -Infinity
+    max: Infinity
+    enumValues: []
+    descendantCount: 0
   - name: Smoke
     path: 
     tooltip: 
@@ -1251,22 +1251,6 @@ MonoBehaviour:
       m_Type:
         m_SerializableType: 
       m_SerializableObject: 
-    min: -Infinity
-    max: Infinity
-    enumValues: []
-    descendantCount: 0
-  - name: Smoke On
-    path: Smoke On
-    tooltip: 
-    space: -1
-    spaceable: 0
-    sheetType: m_Bool
-    realType: Boolean
-    defaultValue:
-      m_Type:
-        m_SerializableType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral,
-          PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: True
     min: -Infinity
     max: Infinity
     enumValues: []
@@ -1283,6 +1267,22 @@ MonoBehaviour:
         m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
           PublicKeyToken=b77a5c561934e089
       m_SerializableObject: 0.5
+    min: -Infinity
+    max: Infinity
+    enumValues: []
+    descendantCount: 0
+  - name: Smoke On
+    path: Smoke On
+    tooltip: 
+    space: -1
+    spaceable: 0
+    sheetType: m_Bool
+    realType: Boolean
+    defaultValue:
+      m_Type:
+        m_SerializableType: System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral,
+          PublicKeyToken=b77a5c561934e089
+      m_SerializableObject: True
     min: -Infinity
     max: Infinity
     enumValues: []
@@ -1350,22 +1350,6 @@ MonoBehaviour:
     max: Infinity
     enumValues: []
     descendantCount: 0
-  - name: Item Color Tint
-    path: Item Color Tint
-    tooltip: 
-    space: -1
-    spaceable: 0
-    sheetType: m_Vector4f
-    realType: Color
-    defaultValue:
-      m_Type:
-        m_SerializableType: UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0,
-          Culture=neutral, PublicKeyToken=null
-      m_SerializableObject: '{"r":1.0,"g":1.0,"b":1.0,"a":0.0}'
-    min: -Infinity
-    max: Infinity
-    enumValues: []
-    descendantCount: 0
   - name: Outline Color
     path: Outline Color
     tooltip: 
@@ -1426,6 +1410,22 @@ MonoBehaviour:
         m_SerializableType: UnityEngine.Gradient, UnityEngine.CoreModule, Version=0.0.0.0,
           Culture=neutral, PublicKeyToken=null
       m_SerializableObject: '{"colorKeys":[{"color":{"r":0.28648054599761965,"g":0.8825448155403137,"b":0.0,"a":1.0},"time":0.0},{"color":{"r":0.1404411792755127,"g":0.7490196228027344,"b":0.0,"a":1.0},"time":1.0}],"alphaKeys":[{"alpha":1.0,"time":0.0},{"alpha":1.0,"time":1.0}],"gradientMode":0}'
+    min: -Infinity
+    max: Infinity
+    enumValues: []
+    descendantCount: 0
+  - name: Item Color Tint
+    path: Item Color Tint
+    tooltip: 
+    space: -1
+    spaceable: 0
+    sheetType: m_Vector4f
+    realType: Color
+    defaultValue:
+      m_Type:
+        m_SerializableType: UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0,
+          Culture=neutral, PublicKeyToken=null
+      m_SerializableObject: '{"r":1.0,"g":1.0,"b":1.0,"a":0.0}'
     min: -Infinity
     max: Infinity
     enumValues: []
@@ -1556,38 +1556,6 @@ MonoBehaviour:
     max: Infinity
     enumValues: []
     descendantCount: 0
-  - name: Sparkle Burst LifeTime
-    path: Sparkle Burst LifeTime
-    tooltip: 
-    space: -1
-    spaceable: 0
-    sheetType: m_Vector2f
-    realType: Vector2
-    defaultValue:
-      m_Type:
-        m_SerializableType: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0,
-          Culture=neutral, PublicKeyToken=null
-      m_SerializableObject: '{"x":0.10000000149011612,"y":0.4000000059604645}'
-    min: -Infinity
-    max: Infinity
-    enumValues: []
-    descendantCount: 0
-  - name: Sparkle Burst Size
-    path: Sparkle Burst Size
-    tooltip: 
-    space: -1
-    spaceable: 0
-    sheetType: m_Float
-    realType: Single
-    defaultValue:
-      m_Type:
-        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
-          PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: 0.05
-    min: -Infinity
-    max: Infinity
-    enumValues: []
-    descendantCount: 0
   - name: Sparkle Burst Texture
     path: Sparkle Burst Texture
     tooltip: 
@@ -1616,6 +1584,38 @@ MonoBehaviour:
         m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
           PublicKeyToken=b77a5c561934e089
       m_SerializableObject: 2
+    min: -Infinity
+    max: Infinity
+    enumValues: []
+    descendantCount: 0
+  - name: Sparkle Burst LifeTime
+    path: Sparkle Burst LifeTime
+    tooltip: 
+    space: -1
+    spaceable: 0
+    sheetType: m_Vector2f
+    realType: Vector2
+    defaultValue:
+      m_Type:
+        m_SerializableType: UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0,
+          Culture=neutral, PublicKeyToken=null
+      m_SerializableObject: '{"x":0.10000000149011612,"y":0.4000000059604645}'
+    min: -Infinity
+    max: Infinity
+    enumValues: []
+    descendantCount: 0
+  - name: Sparkle Burst Size
+    path: Sparkle Burst Size
+    tooltip: 
+    space: -1
+    spaceable: 0
+    sheetType: m_Float
+    realType: Single
+    defaultValue:
+      m_Type:
+        m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral,
+          PublicKeyToken=b77a5c561934e089
+      m_SerializableObject: 0.05
     min: -Infinity
     max: Infinity
     enumValues: []
@@ -8349,7 +8349,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615265}
   m_ExposedName: Item Height
   m_Exposed: 1
-  m_Order: 27
+  m_Order: 0
   m_Category: Item
   m_Min:
     m_Type:
@@ -8430,7 +8430,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615267}
   m_ExposedName: Item Size
   m_Exposed: 1
-  m_Order: 29
+  m_Order: 1
   m_Category: Item
   m_Min:
     m_Type:
@@ -14924,7 +14924,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615611}
   m_ExposedName: Vertical Flare Size
   m_Exposed: 1
-  m_Order: 6
+  m_Order: 2
   m_Category: Vertical Flare
   m_Min:
     m_Type:
@@ -15281,7 +15281,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615624}
   m_ExposedName: Vertical Flare Size Growth (%)
   m_Exposed: 0
-  m_Order: 21
+  m_Order: 3
   m_Category: Vertical Flare
   m_Min:
     m_Type:
@@ -15362,7 +15362,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615626}
   m_ExposedName: Vertical Flare Scale
   m_Exposed: 1
-  m_Order: 12
+  m_Order: 4
   m_Category: Vertical Flare
   m_Min:
     m_Type:
@@ -15778,7 +15778,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615638}
   m_ExposedName: Vertical Flare Position
   m_Exposed: 1
-  m_Order: 17
+  m_Order: 5
   m_Category: Vertical Flare
   m_Min:
     m_Type:
@@ -15859,7 +15859,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615640}
   m_ExposedName: Item Mesh
   m_Exposed: 1
-  m_Order: 30
+  m_Order: 6
   m_Category: Item
   m_Min:
     m_Type:
@@ -16127,7 +16127,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615647}
   m_ExposedName: Vertical Flare
   m_Exposed: 1
-  m_Order: 0
+  m_Order: 8
   m_Category: Vertical Flare
   m_Min:
     m_Type:
@@ -16208,7 +16208,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615651}
   m_ExposedName: Ground Flare On
   m_Exposed: 1
-  m_Order: 1
+  m_Order: 9
   m_Category: Ground Flare
   m_Min:
     m_Type:
@@ -16289,7 +16289,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615653}
   m_ExposedName: Item On
   m_Exposed: 1
-  m_Order: 2
+  m_Order: 10
   m_Category: Item
   m_Min:
     m_Type:
@@ -16373,7 +16373,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615655}
   m_ExposedName: Smoke Size
   m_Exposed: 1
-  m_Order: 8
+  m_Order: 11
   m_Category: Smoke
   m_Min:
     m_Type:
@@ -16454,7 +16454,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615657}
   m_ExposedName: Smoke On
   m_Exposed: 1
-  m_Order: 3
+  m_Order: 12
   m_Category: Smoke
   m_Min:
     m_Type:
@@ -16869,7 +16869,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615673}
   m_ExposedName: Item X Rotation Factor
   m_Exposed: 1
-  m_Order: 31
+  m_Order: 13
   m_Category: Item
   m_Min:
     m_Type:
@@ -16950,7 +16950,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615675}
   m_ExposedName: Item Rotation Multiplier
   m_Exposed: 1
-  m_Order: 34
+  m_Order: 14
   m_Category: Item
   m_Min:
     m_Type:
@@ -17306,7 +17306,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615700}
   m_ExposedName: Item Z Rotation Factor
   m_Exposed: 1
-  m_Order: 33
+  m_Order: 15
   m_Category: Item
   m_Min:
     m_Type:
@@ -17662,7 +17662,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615725}
   m_ExposedName: Item Y Rotation Factor
   m_Exposed: 1
-  m_Order: 32
+  m_Order: 16
   m_Category: Item
   m_Min:
     m_Type:
@@ -17743,7 +17743,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615727}
   m_ExposedName: Item Rotation On
   m_Exposed: 1
-  m_Order: 35
+  m_Order: 17
   m_Category: Item
   m_Min:
     m_Type:
@@ -18163,7 +18163,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615740}
   m_ExposedName: Item Outline On
   m_Exposed: 1
-  m_Order: 9
+  m_Order: 18
   m_Category: Item
   m_Min:
     m_Type:
@@ -18510,7 +18510,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615789}
   m_ExposedName: Smoke Spawn Range
   m_Exposed: 1
-  m_Order: 13
+  m_Order: 19
   m_Category: Smoke
   m_Min:
     m_Type:
@@ -18591,7 +18591,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615793}
   m_ExposedName: Smoke Count
   m_Exposed: 1
-  m_Order: 18
+  m_Order: 20
   m_Category: Smoke
   m_Min:
     m_Type:
@@ -18664,7 +18664,7 @@ MonoBehaviour:
   m_UIIgnoredErrors: []
   m_Parent: {fileID: 114350483966674976}
   m_Children: []
-  m_UIPosition: {x: -443, y: 842}
+  m_UIPosition: {x: -473, y: 928}
   m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_InputSlots:
@@ -18759,7 +18759,7 @@ MonoBehaviour:
   m_UIIgnoredErrors: []
   m_Parent: {fileID: 114350483966674976}
   m_Children: []
-  m_UIPosition: {x: -260, y: 806}
+  m_UIPosition: {x: -290, y: 892}
   m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_InputSlots:
@@ -18895,7 +18895,7 @@ MonoBehaviour:
   m_UIIgnoredErrors: []
   m_Parent: {fileID: 114350483966674976}
   m_Children: []
-  m_UIPosition: {x: -69, y: 806}
+  m_UIPosition: {x: -99, y: 892}
   m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_InputSlots:
@@ -19032,7 +19032,7 @@ MonoBehaviour:
   m_UIIgnoredErrors: []
   m_Parent: {fileID: 114350483966674976}
   m_Children: []
-  m_UIPosition: {x: -647, y: 800}
+  m_UIPosition: {x: -677, y: 886}
   m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_InputSlots:
@@ -19168,7 +19168,7 @@ MonoBehaviour:
   m_UIIgnoredErrors: []
   m_Parent: {fileID: 114350483966674976}
   m_Children: []
-  m_UIPosition: {x: -815, y: 589}
+  m_UIPosition: {x: -845, y: 675}
   m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_InputSlots: []
@@ -19497,7 +19497,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615821}
   m_ExposedName: Outline Color
   m_Exposed: 1
-  m_Order: 10
+  m_Order: 21
   m_Category: Colors
   m_Min:
     m_Type:
@@ -19842,7 +19842,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615831}
   m_ExposedName: Fresnel Color
   m_Exposed: 1
-  m_Order: 14
+  m_Order: 22
   m_Category: Colors
   m_Min:
     m_Type:
@@ -19923,7 +19923,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615833}
   m_ExposedName: Smoke Color
   m_Exposed: 1
-  m_Order: 19
+  m_Order: 23
   m_Category: Colors
   m_Min:
     m_Type:
@@ -20381,7 +20381,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615857}
   m_ExposedName: Item BaseColor
   m_Exposed: 1
-  m_Order: 15
+  m_Order: 24
   m_Category: Item
   m_Min:
     m_Type:
@@ -20532,7 +20532,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615863}
   m_ExposedName: Item Metallic
   m_Exposed: 1
-  m_Order: 20
+  m_Order: 25
   m_Category: Item
   m_Min:
     m_Type:
@@ -20613,7 +20613,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615865}
   m_ExposedName: Item Roughness
   m_Exposed: 1
-  m_Order: 22
+  m_Order: 26
   m_Category: Item
   m_Min:
     m_Type:
@@ -20729,7 +20729,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615869}
   m_ExposedName: Item Normal Map
   m_Exposed: 1
-  m_Order: 25
+  m_Order: 27
   m_Category: Item
   m_Min:
     m_Type:
@@ -20948,7 +20948,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615889}
   m_ExposedName: Spawn Animation Curve
   m_Exposed: 1
-  m_Order: 4
+  m_Order: 28
   m_Category: Animations
   m_Min:
     m_Type:
@@ -21550,7 +21550,7 @@ MonoBehaviour:
   - {fileID: 8926484042661615929}
   m_ExposedName: Flare Color
   m_Exposed: 1
-  m_Order: 23
+  m_Order: 29
   m_Category: Colors
   m_Min:
     m_Type:
@@ -25257,7 +25257,7 @@ MonoBehaviour:
   - {fileID: 8926484042661616060}
   m_ExposedName: Spawn Animation Delay
   m_Exposed: 1
-  m_Order: 11
+  m_Order: 30
   m_Category: Animations
   m_Min:
     m_Type:
@@ -25961,7 +25961,7 @@ MonoBehaviour:
   - {fileID: 8926484042661616080}
   m_ExposedName: Hover Animation Speed
   m_Exposed: 1
-  m_Order: 16
+  m_Order: 31
   m_Category: Animations
   m_Min:
     m_Type:
@@ -26042,7 +26042,7 @@ MonoBehaviour:
   - {fileID: 8926484042661616082}
   m_ExposedName: Hover Height
   m_Exposed: 1
-  m_Order: 24
+  m_Order: 32
   m_Category: Animations
   m_Min:
     m_Type:
@@ -26259,7 +26259,7 @@ MonoBehaviour:
   - {fileID: 8926484042661616088}
   m_ExposedName: Item Color Tint
   m_Exposed: 1
-  m_Order: 5
+  m_Order: 33
   m_Category: Colors
   m_Min:
     m_Type:
@@ -31451,7 +31451,7 @@ MonoBehaviour:
   - {fileID: 8926484042661616537}
   m_ExposedName: Smoke Gravity
   m_Exposed: 1
-  m_Order: 36
+  m_Order: 34
   m_Category: Smoke
   m_Min:
     m_Type:
@@ -31532,7 +31532,7 @@ MonoBehaviour:
   - {fileID: 8926484042661616543}
   m_ExposedName: Sparkles Color
   m_Exposed: 1
-  m_Order: 26
+  m_Order: 35
   m_Category: Colors
   m_Min:
     m_Type:
@@ -31616,7 +31616,7 @@ MonoBehaviour:
   - {fileID: 8926484042661616545}
   m_ExposedName: ShockWave Color
   m_Exposed: 1
-  m_Order: 28
+  m_Order: 36
   m_Category: Colors
   m_Min:
     m_Type:
@@ -31697,7 +31697,7 @@ MonoBehaviour:
   - {fileID: 8926484042661616547}
   m_ExposedName: Sparkle Burst Texture
   m_Exposed: 1
-  m_Order: 2
+  m_Order: 37
   m_Category: Sparkle Burst
   m_Min:
     m_Type:
@@ -31781,7 +31781,7 @@ MonoBehaviour:
   - {fileID: 8926484042661616549}
   m_ExposedName: Sparkle Burst Gravity
   m_Exposed: 1
-  m_Order: 3
+  m_Order: 38
   m_Category: Sparkle Burst
   m_Min:
     m_Type:
@@ -31862,7 +31862,7 @@ MonoBehaviour:
   - {fileID: 8926484042661616551}
   m_ExposedName: Sparkle Burst LifeTime
   m_Exposed: 1
-  m_Order: 0
+  m_Order: 39
   m_Category: Sparkle Burst
   m_Min:
     m_Type:
@@ -32329,7 +32329,7 @@ MonoBehaviour:
   - {fileID: 8926484042661616565}
   m_ExposedName: Sparkle Burst Size
   m_Exposed: 1
-  m_Order: 1
+  m_Order: 43
   m_Category: Sparkle Burst
   m_Min:
     m_Type:

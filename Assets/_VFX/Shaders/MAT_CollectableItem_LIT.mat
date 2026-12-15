@@ -67,11 +67,12 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Animation_Factor: 1
+    - _Animation_Factor: 0.914
+    - _Fresnel_Power: 3
     - _QueueControl: 0
     - _QueueOffset: 0
     m_Colors:
-    - _Color_Tint: {r: 1, g: 1, b: 1, a: 1}
-    - _Fresnel_Color: {r: 4.759381, g: 4.759381, b: 4.759381, a: 1}
+    - _Color_Tint: {r: 1, g: 0.10514349, b: 0, a: 1}
+    - _Fresnel_Color: {r: 6.3541465, g: 0, b: 0, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
