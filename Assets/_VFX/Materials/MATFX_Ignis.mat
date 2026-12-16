@@ -54,9 +54,12 @@ Material:
     - _Fade_Top_to_Bottom: 0
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _Texture_Scroll_Velocity: 0.2
+    - _Texture_Scroll_Velocity: 1
     m_Colors:
-    - _Color: {r: 8, g: 1.773791, b: 0, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Color_Dark: {r: 2.670157, g: 0, b: 0, a: 1}
+    - _Color_HighLight: {r: 3.56487, g: 2.543937, b: 0, a: 1}
+    - _Color_Mid: {r: 3.56487, g: 0.2460293, b: 0, a: 1}
     - _Texture_Offset: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
