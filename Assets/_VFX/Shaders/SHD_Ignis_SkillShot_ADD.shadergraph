@@ -300,6 +300,20 @@
         {
             "m_OutputSlot": {
                 "m_Node": {
+                    "m_Id": "8484a33e51444a0d8a81928ba31b6b2e"
+                },
+                "m_SlotId": 3
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "f1c8a472a78a46e29122817dd5170033"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
                     "m_Id": "85d3e2c1595047599db41c537681a90a"
                 },
                 "m_SlotId": 0
@@ -677,7 +691,7 @@
     "m_Hidden": false,
     "m_ShaderOutputName": "CellDensity",
     "m_StageCapability": 3,
-    "m_Value": 5.0,
+    "m_Value": 8.0,
     "m_DefaultValue": 5.0,
     "m_Labels": [],
     "m_LiteralMode": false
@@ -2220,8 +2234,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -999.0,
-            "y": 486.0000305175781,
+            "x": -1498.000244140625,
+            "y": 379.0000305175781,
             "width": 208.0,
             "height": 360.0000305175781
         }
