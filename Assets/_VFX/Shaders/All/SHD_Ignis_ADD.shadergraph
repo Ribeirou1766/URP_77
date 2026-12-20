@@ -2559,7 +2559,7 @@
     "m_ObjectId": "0a14601a5f594d84bb0ddebfacb8388f",
     "m_Title": "Time Sample",
     "m_Position": {
-        "x": 2034.0001220703125,
+        "x": 2034.0,
         "y": 351.0
     }
 }
@@ -3200,7 +3200,7 @@
     "m_ObjectId": "17b3bd6821fe4289b0d9aa57258fe7b2",
     "m_Title": "Shape Mask + SmoothStep + Heat Distortion",
     "m_Position": {
-        "x": 6418.00048828125,
+        "x": 6418.0,
         "y": 34.0
     }
 }
@@ -5038,7 +5038,7 @@
     "m_ObjectId": "424402cac9484153a4bd4427ebac7761",
     "m_Title": "Color Sampling",
     "m_Position": {
-        "x": 4614.99951171875,
+        "x": 4615.0,
         "y": 981.0
     }
 }
@@ -5097,7 +5097,7 @@
     "m_ObjectId": "44b2439fdbc8424c8760a1c73ed55a0e",
     "m_Title": "SmoothStep Control (Bottom to Top)",
     "m_Position": {
-        "x": -624.0001831054688,
+        "x": -624.0,
         "y": 652.0
     }
 }
@@ -9098,7 +9098,7 @@
     "m_ObjectId": "9d8b4240d5e943cbae210a84664b316f",
     "m_Title": "Edge Mask",
     "m_Position": {
-        "x": 3066.000244140625,
+        "x": 3066.0,
         "y": -797.0
     }
 }
@@ -9473,7 +9473,7 @@
     "m_ObjectId": "a63ab46cf56c4bfca6ecd998627f6fb8",
     "m_Title": "Tex Scroll",
     "m_Position": {
-        "x": 2778.999755859375,
+        "x": 2779.0,
         "y": 346.0
     }
 }
@@ -10178,7 +10178,7 @@
     "m_ObjectId": "b32ced973adc4f8887dea3328c0e2e0b",
     "m_Title": "Main Tex",
     "m_Position": {
-        "x": 4129.00048828125,
+        "x": 4129.0,
         "y": 328.0
     }
 }
@@ -13048,7 +13048,7 @@
     "m_Title": "Heat Distortion ",
     "m_Position": {
         "x": 478.0,
-        "y": -810.0000610351563
+        "y": -810.0
     }
 }
 
