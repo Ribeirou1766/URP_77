@@ -24,12 +24,12 @@ Material:
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
-    - _Tex_Main_Texture:
-        m_Texture: {fileID: 2800000, guid: 9d0508bf44491ac4fbb8f1c4c53537f1, type: 3}
+    - _Main_Tex:
+        m_Texture: {fileID: 2800000, guid: 17a163c0597e61a479aef747f8c3ed19, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _Tex_Secondary_Texture:
-        m_Texture: {fileID: 2800000, guid: 5367d6d311cae7f4cbaeb355deca6d1c, type: 3}
+    - _Side_Tex:
+        m_Texture: {fileID: 2800000, guid: e9156f9d299cbab45b3a95d0477eb733, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:
@@ -46,29 +46,56 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - _Contrast: 0.5
     - _Edge_Mask_Edge_Softness: 0.015
     - _Edge_Mask_Line_Position: 0.5
-    - _Edge_Mask_Line_Thickness: 1
+    - _Edge_Mask_Line_Thickness: 0.3
     - _Edge_Mask_Noise_Scale: 80
     - _Edge_Mask_Noise_Strength: 0.07
-    - _Heat_Distortion_Noise_Scale: 20
-    - _Heat_Distortion_Power: 0.05
+    - _Edge_Mask_Position: 0.5
+    - _Edge_Mask_Softness: 0.1409
+    - _Edge_Mask_Strength: 0.091
+    - _Edge_Mask_Width: 0
+    - _Heat_Dis_Power: 0.05
+    - _Heat_Dis_Scale: 20
+    - _Main_Heat_Dis_Power: 0.154
+    - _Main_Heat_Dis_Scale: 37.07
+    - _Main_Highlight_Softness: 0.958
+    - _Main_Highlight_Value: 0
+    - _Main_Tex_Scroll_Velocity: -0.5
+    - _Main_Tex_Scroll_on_Y: 0
     - _Mesh_Rotation_Speed: 2
+    - _Noise_Dissolve_Amount: 0.545
+    - _Noise_Dissolve_Scale: 100
+    - _Noise_Dissolve_Softness: 0.02
     - _QueueControl: 0
     - _QueueOffset: 0
     - _Scan_Effect_Displacement_Strength: 0.15
     - _Scan_Effect_Softness: 0.08
     - _Scan_Effect_Speed: 0.5
     - _Scan_Effect_Thickness: 0.18
-    - _Texture_Scroll_Main_Scroll_On_Y: 1
-    - _Texture_Scroll_Main_Velocity: -0.5
-    - _Texture_Scroll_Secondary_Scroll_On_Y: 1
-    - _Texture_Scroll_Secondary_Velocity: -0.2
+    - _Scan_Softness: 0.08
+    - _Scan_Speed: 0.5
+    - _Scan_Strength: 0.15
+    - _Scan_Thickness: 0.18
+    - _Side_Edge_Softness: 0.2
+    - _Side_Edge_Value: 0.5
+    - _Side_Heat_Dis_Power: 0.05
+    - _Side_Heat_Dis_Scale: 20
+    - _Side_Highlight_Softness: 0.2
+    - _Side_Highlight_Value: 0.5
+    - _Side_Tex_Scroll_Velocity: -0.2
+    - _Side_Tex_Scroll_on_Y: 1
+    - _Texture_MidTone: 1
+    - _Tone_Softness: 0.1
     m_Colors:
-    - _Color_Main_Texture: {r: 0.7696333, g: 8, b: 0, a: 1}
-    - _Color_Secondary_Texture: {r: 0, g: 1, b: 0.2348437, a: 1}
-    - _Tex_Main_Texture_Tilling: {r: 1, g: 1, b: 0, a: 0}
-    - _Tex_Secondary_Texture_Tilling: {r: 1, g: 2, b: 0, a: 0}
+    - _Main_Tex_Color: {r: 10.680627, g: 0.7792858, b: 0, a: 1}
+    - _Main_Tex_Color_2: {r: 0, g: 1, b: 0.2348437, a: 1}
+    - _Main_Tex_Tilling: {r: 1, g: 1, b: 0, a: 0}
+    - _Mesh_Rotation_Axis: {r: 0, g: 1, b: 0, a: 0}
+    - _Side_Tex_Color: {r: 0, g: 1, b: 0.2348437, a: 1}
+    - _Side_Tex_Color_2: {r: 0, g: 1, b: 0.2348437, a: 1}
+    - _Side_Tex_Tilling: {r: 1, g: 2, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &5711272646398553629
