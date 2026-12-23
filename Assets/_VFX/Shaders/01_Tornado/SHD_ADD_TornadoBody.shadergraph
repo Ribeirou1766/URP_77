@@ -805,7 +805,7 @@
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "5d735da90a044d169934d472c66cc429"
+                    "m_Id": "599d2227d2564cf8b33bdbb0c746e22b"
                 },
                 "m_SlotId": 0
             }
@@ -819,7 +819,7 @@
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "7850bd0af359480a84cd5cc210dc9157"
+                    "m_Id": "b6360013c62a401fb7ff7e3e5114aa9c"
                 },
                 "m_SlotId": 0
             }
@@ -1393,7 +1393,7 @@
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "599d2227d2564cf8b33bdbb0c746e22b"
+                    "m_Id": "5d735da90a044d169934d472c66cc429"
                 },
                 "m_SlotId": 0
             }
@@ -1407,7 +1407,7 @@
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "b6360013c62a401fb7ff7e3e5114aa9c"
+                    "m_Id": "7850bd0af359480a84cd5cc210dc9157"
                 },
                 "m_SlotId": 0
             }
@@ -4333,10 +4333,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -5163.0,
-            "y": 1331.0001220703125,
+            "x": -5492.00048828125,
+            "y": 796.0000610351563,
             "width": 183.0,
-            "height": 33.9998779296875
+            "height": 34.00006103515625
         }
     },
     "m_Slots": [
@@ -4433,10 +4433,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -3982.000244140625,
-            "y": 699.0001220703125,
-            "width": 130.00048828125,
-            "height": 117.99981689453125
+            "x": -3992.00048828125,
+            "y": 671.0000610351563,
+            "width": 130.0,
+            "height": 118.0
         }
     },
     "m_Slots": [
@@ -4568,7 +4568,7 @@
     "m_ObjectId": "20d9c733305d407baa0c3205b97f0df6",
     "m_Title": "Textures Animations",
     "m_Position": {
-        "x": -5951.99951171875,
+        "x": -5952.0,
         "y": 262.9999694824219
     }
 }
@@ -5898,7 +5898,7 @@
     "m_Title": "Main Texture Coloring",
     "m_Position": {
         "x": -2245.0,
-        "y": 1295.9998779296875
+        "y": 1296.0
     }
 }
 
@@ -6014,8 +6014,8 @@
     "m_ObjectId": "32ab99395d7c4f8d85f06bff06b130e2",
     "m_Title": "Main + Side Textures Colors",
     "m_Position": {
-        "x": -87.00004577636719,
-        "y": 1844.0
+        "x": -87.0,
+        "y": 1843.9998779296875
     }
 }
 
@@ -8515,10 +8515,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -5443.0,
-            "y": 854.0000610351563,
+            "x": -5148.0,
+            "y": 1452.0001220703125,
             "width": 180.0,
-            "height": 34.0001220703125
+            "height": 33.9998779296875
         }
     },
     "m_Slots": [
@@ -9069,10 +9069,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -4742.99951171875,
-            "y": 1488.0001220703125,
-            "width": 169.99951171875,
-            "height": 141.999755859375
+            "x": -4756.0,
+            "y": 1687.9998779296875,
+            "width": 208.0,
+            "height": 326.0
         }
     },
     "m_Slots": [
@@ -9095,7 +9095,7 @@
         "else"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": false,
+    "m_PreviewExpanded": true,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
@@ -10767,10 +10767,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -4741.0,
-            "y": 1327.0,
-            "width": 170.0,
-            "height": 142.0001220703125
+            "x": -4753.0,
+            "y": 1300.0001220703125,
+            "width": 207.99951171875,
+            "height": 326.0
         }
     },
     "m_Slots": [
@@ -10793,7 +10793,7 @@
         "else"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": false,
+    "m_PreviewExpanded": true,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
@@ -13393,8 +13393,8 @@
     "m_ObjectId": "a403256a4ead41d29d261a27a3387da9",
     "m_Title": "Mesh Rotation on Y Axis",
     "m_Position": {
-        "x": -2186.999755859375,
-        "y": -705.9999389648438
+        "x": -2187.0,
+        "y": -706.0001831054688
     }
 }
 
@@ -13965,8 +13965,8 @@
     "m_ObjectId": "aafebdf749124268b55f78f30f0dbd43",
     "m_Title": "Scan Line Distortion",
     "m_Position": {
-        "x": -4701.99951171875,
-        "y": -696.9999389648438
+        "x": -4702.0,
+        "y": -697.0001831054688
     }
 }
 
@@ -14405,8 +14405,8 @@
     "m_ObjectId": "b2e1572982b743618f96dee6cfa209a2",
     "m_Title": "Middle Edge Mask With Noise DIstortion",
     "m_Position": {
-        "x": -416.9998779296875,
-        "y": 2644.999755859375
+        "x": -417.0,
+        "y": 2645.0
     }
 }
 
@@ -16687,10 +16687,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -4168.99951171875,
-            "y": 689.0,
-            "width": 144.999755859375,
-            "height": 127.99993896484375
+            "x": -4310.00048828125,
+            "y": 688.0000610351563,
+            "width": 145.0,
+            "height": 128.0
         }
     },
     "m_Slots": [
@@ -18576,7 +18576,7 @@
     "m_Title": "Noise Dissolve",
     "m_Position": {
         "x": -2236.0,
-        "y": 281.9999694824219
+        "y": 282.0
     }
 }
 
@@ -20014,7 +20014,7 @@
     "m_Hidden": false,
     "m_PerRendererData": false,
     "m_customAttributes": [],
-    "m_Value": 0.05000000074505806,
+    "m_Value": 0.0,
     "m_FloatType": 1,
     "m_LiteralFloatMode": false,
     "m_RangeValues": {
